@@ -12,13 +12,13 @@ class Aluno {
         echo $this->nome;
         echo $this->idade;
     }
-    
+
     public function getNome() {
-        return $nome;
+        return $this->nome;
     }
 
     public function getIdade() {
-        return $idade;
+        return $this->idade;
     }
 
     public function setNome($nome) {
